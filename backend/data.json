@@ -1,0 +1,73 @@
+{
+  "bookings": [
+    {
+      "id": "1771764180118",
+      "applicant": "谢艳珍",
+      "department": "市场部",
+      "costDepartment": "市场部",
+      "date": "2026-02-22",
+      "timeSlot": "9:00-10:00",
+      "peopleCount": 1,
+      "accompanyingPersons": "",
+      "guide": {
+        "id": "C",
+        "name": "C",
+        "department": "市场部"
+      },
+      "status": "已确认",
+      "createdAt": "2026-02-22T12:43:00.118Z"
+    },
+    {
+      "id": "1771765458866",
+      "applicant": "ytm ",
+      "department": "办公室",
+      "costDepartment": "办公室",
+      "date": "2026-02-22",
+      "timeSlot": "15:00-16:00",
+      "peopleCount": 1,
+      "accompanyingPersons": "",
+      "guide": {
+        "id": "A",
+        "name": "A",
+        "department": "办公室"
+      },
+      "status": "已确认",
+      "createdAt": "2026-02-22T13:04:18.866Z"
+    },
+    {
+      "id": "1771770346947",
+      "applicant": "李锦大",
+      "department": "办公室",
+      "costDepartment": "品牌市场部",
+      "date": "2026-02-25",
+      "timeSlot": "9:00-10:00",
+      "peopleCount": 1,
+      "accompanyingPersons": "",
+      "guide": {
+        "id": "B",
+        "name": "B",
+        "department": "办公室"
+      },
+      "status": "已确认",
+      "createdAt": "2026-02-22T14:25:46.947Z"
+    },
+    {
+      "id": "1771770923810",
+      "applicant": "李智",
+      "department": "公共安全事业部",
+      "costDepartment": "办公室",
+      "date": "2026-02-26",
+      "timeSlot": "11:00-12:00",
+      "peopleCount": 3,
+      "accompanyingPersons": "",
+      "guide": {
+        "id": "D",
+        "name": "D",
+        "department": "行政部"
+      },
+      "status": "已确认",
+      "createdAt": "2026-02-22T14:35:23.810Z"
+    }
+  ],
+  "lastGuideIndex": 0
+}
